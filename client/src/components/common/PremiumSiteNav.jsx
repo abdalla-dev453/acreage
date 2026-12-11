@@ -184,8 +184,6 @@ export default function PremiumSiteNav() {
               <div
                 key={group.id}
                 className={`nav-group${isOpen ? " open" : ""}`}
-                onMouseEnter={() => setOpenGroup(group.id)}
-                onMouseLeave={() => setOpenGroup(null)}
               >
                 <button
                   type="button"
@@ -282,8 +280,6 @@ export default function PremiumSiteNav() {
       {openGroup && (
         <div
           className="nav-mega"
-          onMouseEnter={() => setOpenGroup(openGroup)}
-          onMouseLeave={() => setOpenGroup(null)}
         >
           <div className="nav-mega-inner">
             <aside className="nav-mega-aside">
