@@ -13,6 +13,7 @@ import { AuthContext } from '../context/AuthContext';
 import SEO from '../components/common/SEO';
 import PremiumSiteNav from '../components/common/PremiumSiteNav';
 import PremiumFooter from '../components/common/PremiumFooter';
+import agricultureImage from '../assets/agriculture.jpeg';
 
 const MARKET_ROWS = [
   { crop: 'MAIZE', unit: '90KG BAG', price: 'KES 4,250', delta: '+3.2%', up: true },
@@ -149,7 +150,7 @@ export default function Home() {
           <div className="relative mx-auto lg:mx-0 max-w-sm w-full">
             <div className="p-3.5 bg-white border border-brand-sand rounded-xl shadow-premium-lg">
               <img
-                src="https://img.magnific.com/free-photo/happy-cheerful-african-american-farm-worker-holding-crate-full-local-eco-friendly-ripe-leafy-greens-from-sustainable-crop-harvest-entrepreneurial-bio-permaculture-greenhouse-farm_482257-64585.jpg?semt=ais_test_b&w=740&q=80"
+                src={agricultureImage}
                 alt="Crops ready for trade on Acreage"
                 className="w-full h-72 sm:h-80 object-cover rounded-lg"
               />
@@ -254,7 +255,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-2 gap-8 sm:gap-12 items-center">
           <div className="relative rounded-2xl overflow-hidden shadow-premium-lg border border-brand-sand group">
             <img
-              src="https://as2.ftcdn.net/v2/jpg/20/35/00/49/1000_F_2035004950_iUoTAxq2iWjDHU07RKd1vp6MWpkxRJ3e.jpg"
+              src={agricultureImage}
               alt="Tractor working green field"
               className="w-full h-72 sm:h-96 object-cover transform group-hover:scale-105 transition-transform duration-500"
             />
